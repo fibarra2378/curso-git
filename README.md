@@ -1,2 +1,2 @@
 # Proyecto de Práctica de Git
-Línea editada desde la rama main
+Línea editada desde la rama de diseño
