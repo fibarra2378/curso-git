@@ -1,1 +1,1 @@
-# Proyecto de Práctica de Git
+Texto desde la rama de diseño
