@@ -1,1 +1,3 @@
-Texto desde la rama principal
+HEAD
+Proyecto de Práctica: Integración de Diseño y Rama Principal
+feature-diseño
